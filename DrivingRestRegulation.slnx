@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Taskr.DrivingRest.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Taskr.DrivingRest.Tests.csproj" />
+  </Folder>
+</Solution>
