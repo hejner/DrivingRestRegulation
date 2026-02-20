@@ -10,9 +10,12 @@
     <Authors>Taskr</Authors>
     <Description>Validation library for EU driving and rest-time constraints based on Regulation (EC) No 561/2006.</Description>
     <PackageTags>tachograph;fleet;compliance;driving;rest;eu</PackageTags>
+    <PackageProjectUrl>https://github.com/hejner/DrivingRestRegulation</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/hejner/DrivingRestRegulation</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    
+
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);1591</NoWarn>
   </PropertyGroup>
